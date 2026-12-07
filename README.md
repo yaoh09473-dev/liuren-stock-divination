@@ -13,8 +13,9 @@ Liuren divination skill for intraday trading of stocks, US-stock perpetuals and 
 
 ## 流程要点
 
+- 自己排盘发给ai，最好是文字文字版
 - 占断前先提供标的、持仓与占问意图，缺项时最多补问 3 个问题。
-- 先运行 `scripts/liuren_market_prep.py` 拿到美股时段与休市日历、四柱旬空核验、流时天地盘合冲破空、10 分钟干支刻排表、OKX K 线与 15m ATR(14) 风控锚点、资金费率与基差，再做推演。
+- 先运行 `scripts/liuren_market_prep.py` 拿到美股时段与休市日历、四柱旬空核验、流时天地盘合冲破空、10 分钟干支刻排表、交易所K 线与 15m ATR(14) 风控锚点、资金费率与基差，再做推演。
 - 先盲断定性、后对齐持仓，防止迎合偏见。
 - 按 `SKILL.md` 中的双层止损进行风控。
 - 仅用于交易占断，不作其他用途。
